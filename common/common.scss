@@ -113,6 +113,13 @@ $rail-open: ":hover, :has(:focus-visible), :has(.sidebar-more-section-trigger[ar
           width: calc(var(--el-rail-width) - 1em);
         }
 
+        // hide sections from the sidebar
+        .sidebar-section-wrapper[data-section-name="categories"],
+        .sidebar-section-wrapper[data-section-name="tags"],
+        .sidebar-section-wrapper[data-section-name="chat-channels"],
+        .sidebar-section-wrapper[data-section-name="chat-dms"] {
+          display: none !important;
+}
         // unread / new counts shrink to a dot on the icon
         .sidebar-section-link-content-badge,
         .sidebar-section-link-suffix.unread {
