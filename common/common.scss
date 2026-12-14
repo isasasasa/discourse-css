@@ -19,6 +19,16 @@ $el-card-hover: 0 10px 24px rgb(0, 0, 0, 0.12);
   background: var(--tertiary-hover);
 }
 
+/* Hide sections from the main sidebar
+*/ 
+
+.sidebar-section-wrapper[data-section-name="categories"],
+.sidebar-section-wrapper[data-section-name="tags"],
+.sidebar-section-wrapper[data-section-name="chat-dms"],
+.sidebar-section-wrapper[data-section-name="chat-channels"] {
+  display: none;
+}
+
 /* idk how to remove Docs the right way so its gonna be this.
    Docs and Roster are librarians only; the el-librarian class comes from
    javascripts/discourse/api-initializers/el-librarian-links.js */
